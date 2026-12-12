@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ilia Xrysw Hernandez</h1>
 <h3 align="center">Data Scientist | Financial Advisor | Process Engineer</h3>
 
-<img align="right" alt="Coding" width="400" src="Avatar.png">
+<img align="right" alt="Pixel-art character with a computer monitor for a head" width="400" src="Avatar-Fresh-Food.webp">
 
 Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Chemistry 🔬 and Finance 📈
 
