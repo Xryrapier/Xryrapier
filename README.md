@@ -5,17 +5,24 @@
 
 Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Chemistry 🔬 and Finance 📈
 
-- 🔭 Currently working on [Robo Advisor](https://roboadvisor.streamlit.app/) & [Olist platform](https://github.com/Xryrapier/Olist-improve-revenue/tree/main).
-- 💬 Ask me about anything related to finance, process optimization, or creating a great work environments.
+- 💬 Ask me about anything related to finance, process optimization, or creating great work environments.
 - 📫 Reach me at [xrysw_jj@hotmail.com](mailto:xrysw_jj@hotmail.com).
 
-## Selected data science projects
+## Current work in bakery operations
+
+I’m working on bakery projects that bring staff scheduling, demand forecasting, and inventory into day-to-day planning.
+
+- **Staff scheduling** — Automatically generate and optimize staff schedules.
+- **PAL lists** — Correct PAL lists using demand forecasts that account for school calendars, weather, and seasonality.
+- **Inventory** — Build small projects to help manage day-to-day inventory.
+
+## Past data science projects
 
 ### Olist · Marketplace analytics
-**How are delivery times and customer ratings related, and where should Olist investigate opportunities to improve merchant sales?** This case study frames the business question and identifies the data needed to evaluate it. [Project brief](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/README.md#project-objective) · [Infographic](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/infograph.png)
+**How are delivery times and customer ratings related, and where should Olist investigate opportunities to improve merchant sales?** This case study frames the business question and identifies the data needed to evaluate it. [Project brief](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/README.md#project-objective) · [Infographic](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/infograph.png) · [Repository](https://github.com/Xryrapier/Olist-improve-revenue/tree/main)
 
 ### Robo Advisor · Portfolio optimization
-**How can a risk-tolerance estimate inform portfolio selection, and what trade-offs emerge between expected return and volatility?** This academic project connects a risk prediction endpoint to a portfolio selection routine. The optimization code traces the efficient frontier by minimizing volatility for a range of target returns. [Prediction endpoint](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/api/app.py#L42-L77) · [Efficient frontier implementation](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/ml_logic/finfuncs.py#L136-L191) · [Project overview](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/README.md)
+**How can a risk-tolerance estimate inform portfolio selection, and what trade-offs emerge between expected return and volatility?** This academic project connects a risk prediction endpoint to a portfolio selection routine. The optimization code traces the efficient frontier by minimizing volatility for a range of target returns. [Prediction endpoint](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/api/app.py#L42-L77) · [Efficient frontier implementation](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/ml_logic/finfuncs.py#L136-L191) · [Project overview](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/README.md) · [Streamlit app](https://roboadvisor.streamlit.app/)
 
 ## Data science learning path
 
