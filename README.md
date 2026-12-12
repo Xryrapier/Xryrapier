@@ -10,11 +10,11 @@ Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Ch
 
 ## Process optimization in fresh food retail
 
-As a Fresh Food Specialist, I develop tools to help retail teams plan staffing, adapt daily checks to expected demand, and manage inventory.
+As a Fresh Food Specialist, I build tools that help store teams decide how much to produce, how to staff each shift, and how to organize daily work.
 
-- **Staff scheduling** — Automatically generate and optimize staff schedules.
-- **Process checklists** — Adjust process checklists using demand forecasts informed by school calendars, weather, and seasonality.
-- **Inventory management** — Build small tools to help teams manage day-to-day inventory.
+- **Demand forecasting and production planning** — I use historical sales, weather, school calendars, and seasonality to estimate demand for each product. An interpretable model adjusts recommended production quantities in the Excel workbook teams already use.
+- **Staff scheduling** — I build tools that generate weekly rosters around availability, skills, approved leave, and working-hour limits. Coverage views let teams review staffing in 30-minute intervals and compare scheduled hours against the weekly labor budget.
+- **Daily operations and inventory** — I turn recurring tasks into interactive guides organized by role and time of day, with quick references for stock counts and setup.
 
 ## Past data science projects
 
