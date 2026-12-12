@@ -9,6 +9,21 @@ Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Ch
 - 💬 Ask me about anything related to finance, process optimization, or creating a great work environments.
 - 📫 Reach me at [xrysw_jj@hotmail.com](mailto:xrysw_jj@hotmail.com).
 
+## Selected data science projects
+
+### Olist · Marketplace analytics
+**How are delivery times and customer ratings related, and where should Olist investigate opportunities to improve merchant sales?** This case study frames the business question and identifies the data needed to evaluate it. [Project brief](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/README.md#project-objective) · [Infographic](https://github.com/Xryrapier/Olist-improve-revenue/blob/31f64807457947dc45687216fe3aa698ed2c8111/infograph.png)
+
+### Robo Advisor · Portfolio optimization
+**How can a risk-tolerance estimate inform portfolio selection, and what trade-offs emerge between expected return and volatility?** This academic project connects a risk prediction endpoint to a portfolio selection routine. The optimization code traces the efficient frontier by minimizing volatility for a range of target returns. [Prediction endpoint](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/api/app.py#L42-L77) · [Efficient frontier implementation](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/eficient_frontier/ml_logic/finfuncs.py#L136-L191) · [Project overview](https://github.com/Xryrapier/eficient_frontier/blob/60145da8e180792afa6d931c5ae771558d9b1a66/README.md)
+
+## Data science learning path
+
+- **Foundations** — Python, Git, debugging, SQL, and relational data.
+- **Data collection and analysis** — APIs, web scraping, data cleaning, exploratory analysis, and visualization.
+- **Statistics and machine learning** — probability, regression, classification, feature engineering, and model evaluation.
+- **Specialized modeling and delivery** — time series, NLP, and neural networks, followed by model lifecycle, APIs, and app interfaces.
+
 ## Connect with me
 <a href="https://www.linkedin.com/in/ilia-xrysw-hernandez" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 
@@ -17,15 +32,3 @@ Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Ch
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Xryrapier&show_icons=true&theme=dark&locale=en)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Xryrapier&theme=dark&layout=compact)
-
-## Skils
-- Web Scraping
-- Data wrangling and cleaning
-- Exploratory data analysis
-- Statistical analysis and modeling
-- Machine learning
-- Data visualization
-
-
-
-
