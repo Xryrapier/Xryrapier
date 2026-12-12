@@ -8,13 +8,13 @@ Welcome! I'm a data scientist 👨‍💻 with a background in Pharmaceutical Ch
 - 💬 Ask me about anything related to finance, process optimization, or creating great work environments.
 - 📫 Reach me at [xrysw_jj@hotmail.com](mailto:xrysw_jj@hotmail.com).
 
-## Current work in bakery operations
+## Process optimization in fresh food retail
 
-I’m working on bakery projects that bring staff scheduling, demand forecasting, and inventory into day-to-day planning.
+As a Fresh Food Specialist, I develop tools to help retail teams plan staffing, adapt daily checks to expected demand, and manage inventory.
 
 - **Staff scheduling** — Automatically generate and optimize staff schedules.
-- **PAL lists** — Correct PAL lists using demand forecasts that account for school calendars, weather, and seasonality.
-- **Inventory** — Build small projects to help manage day-to-day inventory.
+- **Process checklists** — Adjust process checklists using demand forecasts informed by school calendars, weather, and seasonality.
+- **Inventory management** — Build small tools to help teams manage day-to-day inventory.
 
 ## Past data science projects
 
